@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.elfogondenacha.app",
+    "sha256_cert_fingerprints": ["08:F2:E3:F2:60:F8:39:70:43:CB:D5:F6:AD:56:86:6F:2D:81:0B:DE:FF:6B:C0:B9:65:6D:20:F9:DF:31:50:F7"]
+  }
+}]
